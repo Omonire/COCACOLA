@@ -8,35 +8,35 @@ def index():
 
 @app.route('/COCA')
 def coca():
-    return render_template('index.html', title='COCA')
+    return render_template('coca.html')
 
 @app.route('/COCA-ONE')
 def coca_one():
-    return render_template('index.html', title='COCA-ONE')
+    return render_template('coca_one.html')
 
 @app.route('/COCA-TWO')
 def coca_two():
-    return render_template('index.html', title='COCA-TWO')
+    return render_template('coca_two.html')
 
 @app.route('/COCA-THREE')
 def coca_three():
-    return render_template('index.html', title='COCA-THREE')
+    return render_template('coca_three.html')
 
 @app.route('/COCA-FOUR')
 def coca_four():
-    return render_template('index.html', title='COCA-FOUR')
+    return render_template('coca_four.html')
 
 @app.route('/COCA-FIVE')
 def coca_five():
-    return render_template('index.html', title='COCA-FIVE')
+    return render_template('coca_five.html')
 
 @app.route('/COCA-SIX')
 def coca_six():
-    return render_template('index.html', title='COCA-SIX')
+    return render_template('coca_six.html')
 
 @app.route('/COCA-SEVEN')
 def coca_seven():
-    return render_template('index.html', title='COCA-SEVEN')
+    return render_template('coca_seven.html')
 
 if __name__ == '__main__':
     app.run(debug=True)
